@@ -6,8 +6,8 @@ Universidad Técnica Federico Santa María.
 
 ## Integrantes
 
-| Nombre completo | Rol USM | Correo institucional |
-|---|---|---|
+| Nombre completo |
+|---|
 | [Alex Patricio Cordero Carreño] |
 
 ## Descripción
